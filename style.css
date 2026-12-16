@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background-color: #f8f7f4;
+  color: #1f2421;
+  line-height: 1.6;
+}
+
+.hero {
+  background-color: #1f2421;
+  color: #ffffff;
+  text-align: center;
+  padding: 56px 20px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #d6d9d7;
+  margin-bottom: 22px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #c87d32;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  margin: 24px 0 14px;
+  font-size: 1.35rem;
+  border-right: 4px solid #c87d32;
+  padding-right: 10px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e6e3dc;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #c87d32;
+}
+
+.card p {
+  font-size: 0.92rem;
+  color: #555b57;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px 16px;
+  background-color: #efede7;
+  color: #444946;
+  font-size: 0.9rem;
+}
